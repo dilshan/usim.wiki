@@ -9,3 +9,7 @@ cd src
 make clean
 make
 </pre>
+
+### Windows
+
+To compile the source [MinGW](http://www.mingw.org) is required to install on the Windows with GCC. After installing MinGW issue `make or `mingw-make` commands to compile the source code.

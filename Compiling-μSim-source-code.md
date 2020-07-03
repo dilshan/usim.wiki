@@ -18,3 +18,11 @@ To compile the source [MinGW](http://www.mingw.org) is required to install on th
 cd src
 mingw-make
 </pre>
+
+### Arduino
+
+The current version of μSim supports _Arduino Uno_ and _Arduino MEGA 2560_ boards only. μSim Arduino version is available at the `/src/arduinousim` directory. 
+
+For Arduino platforms only μSim is available. Hex file conversion utility is not available for the Arduino boards. 
+
+μSim source can directly compile using Arduino IDE, and it does not require any 3rd party libraries. 

@@ -1,6 +1,6 @@
 _hexconv_ is a tool to convert _Intel Hex_ files into binary files. This utility is specifically designed to convert hex files generate by PICmicro high-level compiles, which including _XC8_, _SDCC_, _mikroC PRO for PIC_, etc. 
 
-When compiling source code this executable gets generated in the `/bin` directory. 
+When [compiling source](https://github.com/dilshan/usim/wiki/Compiling-%CE%BCSim-source-code) code this executable gets generated in the `/bin` directory. 
 
 The conversion process is straight forward and it only requires a path to the hex file.
 

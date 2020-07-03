@@ -10,4 +10,4 @@
 
 - Not support for built-in peripherals such as timers, ADC/DAC, CCP, USART, etc. This simulator provides only PICmicro CPU and ALU functionalities only. 
 - Not support for interrupts.
-- Ignore SLEEP, RETFIE, and CLRWDT instructions.
+- Ignore `SLEEP`, `RETFIE`, and `CLRWDT` instructions.

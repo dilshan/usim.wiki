@@ -1,0 +1,1 @@
+The current version of μSim is available for Linux, Windows, and Arduino platforms. This page describes the prerequisites and compilation steps for each of the above platforms.

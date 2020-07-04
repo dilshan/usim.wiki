@@ -2,7 +2,7 @@ The PC version of μSim can launch by executing `usim` with _bin_ file. The comm
 
 **Parameters:**
 
-_usim_ <_file name to the bil file_>
+_usim_ <_file name to the bin file_>
 
 **Example:**
 

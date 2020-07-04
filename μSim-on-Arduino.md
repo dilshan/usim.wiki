@@ -27,3 +27,7 @@ The suggested wiring layouts for _Arduino Uno_ and _Arduino MEGA 2560_ are illus
 | 4               | MOSI   | 51          |
 | 5               | SCK    | 52          |
 | 6               | CS     | 53          |
+
+After setting up the board, compile and upload the script at `/src/arduinousim` directory into the _Arduino_. Before compile, makes sure to select the correct board type from the _Arduino IDE_.
+
+To run the simulation, copy the _bin_ file into the micro SD card and rename it as `usimboot.bin`. As the last step insert micro SD card into the SD card module and press the _Reset_ button at the _Arduino_ board.

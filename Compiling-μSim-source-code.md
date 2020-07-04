@@ -1,5 +1,23 @@
 The current version of μSim is available for Linux, Windows, and Arduino platforms. This page describes the prerequisites and compilation steps for each of the above platforms.
 
+The latest μSim source is available at [μSim Git repository](https://github.com/dilshan/usim). To obtain the source clone the Git repository with the following command:
+
+<pre>
+git clone https://github.com/dilshan/usim.git
+</pre>
+
+Before compiling the source make sure to create bin and obj directories with following commands:
+
+<pre>
+cd usim
+mkdir bin
+mkdir obj
+
+cd obj
+mkdir hexconv
+mkdir usim
+</pre>
+
 ### Linux
 
 In the Linux environment, the source code can directly compile using GCC C/C++ toolchain with the `make` command. 

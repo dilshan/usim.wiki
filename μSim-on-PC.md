@@ -30,7 +30,7 @@ STATUS: 0x18	C: 0	 DC: 0	 Z: 0	 PD: 1
 --------------------------------------------------------------------------------
 </pre>
 
-**A** key: Dump the value of the program counter (PC).
+**A** key: Dump the value of the program counter (`PC`).
 
 <pre>
 Current Address:  0x3F8
@@ -68,14 +68,14 @@ Current Index: 0
 --------------------------------------------------------------------------------
 </pre>
 
-**1** key: Print value of the PORTA and execute the next instruction.
+**1** key: Print value of the `PORTA` and execute the next instruction.
 
 <pre>
 0x00	0x00	0x00	0x00	0x00	0x00	0x00	0x00	0x00	0x00	
 0x00	0x01	0x01	0x01	0x01	0x01	0x01	0x01	0x01	0x01
 </pre>
 
-**2** key: Print value of the PORTB and execute the next instruction.
+**2** key: Print value of the `PORTB` and execute the next instruction.
 
 <pre>
 0x00	0x00	0x00	0x00	0x00	0x00	0x00	0x00	0x00	0x00	

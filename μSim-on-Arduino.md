@@ -38,25 +38,25 @@ To run the simulation, copy the _bin_ file into the micro SD card and rename it 
 
 In _Arduino_ platforms, `PORTA` and `PORTB` registers are mapped to the hardware ports of the _Arduino_ board. The mapping details are listed in the below table.
 
-| PORT     | Arduino Uno Pin | Arduino MEGA 2560 Pin |
-|----------|-----------------|-----------------------|
-| PORTA[0] | A0              | 22                    |
-| PORTA[1] | A1              | 23                    |
-| PORTA[2] | A2              | 24                    |
-| PORTA[3] | A3              | 25                    |
-| PORTA[4] | A4              | 26                    |
-| PORTA[5] | A5              | 27                    |
-| PORTA[6] | _RESET_         | 28                    |
-| PORTA[7] | _N/A_           | 29                    |
+| PORT      | Arduino Uno Pin | Arduino MEGA 2560 Pin |
+|-----------|-----------------|-----------------------|
+| PORTA [0] | A0              | 22                    |
+| PORTA [1] | A1              | 23                    |
+| PORTA [2] | A2              | 24                    |
+| PORTA [3] | A3              | 25                    |
+| PORTA [4] | A4              | 26                    |
+| PORTA [5] | A5              | 27                    |
+| PORTA [6] | _RESET_         | 28                    |
+| PORTA [7] | _N/A_           | 29                    |
 
 
-| PORT     | Arduino Uno Pin | Arduino MEGA 2560 Pin |
-|----------|-----------------|-----------------------|
-| PORTB[0] | 0               | 37                    |
-| PORTB[1] | 1               | 36                    |
-| PORTB[2] | 2               | 35                    |
-| PORTB[3] | 3               | 34                    |
-| PORTB[4] | 4               | 33                    |
-| PORTB[5] | 5               | 32                    |
-| PORTB[6] | 6               | 31                    |
-| PORTB[7] | 7               | 30                    |
+| PORT      | Arduino Uno Pin | Arduino MEGA 2560 Pin |
+|-----------|-----------------|-----------------------|
+| PORTB [0] | 0               | 37                    |
+| PORTB [1] | 1               | 36                    |
+| PORTB [2] | 2               | 35                    |
+| PORTB [3] | 3               | 34                    |
+| PORTB [4] | 4               | 33                    |
+| PORTB [5] | 5               | 32                    |
+| PORTB [6] | 6               | 31                    |
+| PORTB [7] | 7               | 30                    |

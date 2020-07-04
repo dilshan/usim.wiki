@@ -6,7 +6,7 @@ The latest μSim source is available at [μSim Git repository](https://github.co
 git clone https://github.com/dilshan/usim.git
 </pre>
 
-Before compiling the source make sure to create bin and obj directories with following commands:
+Before compiling the source make sure to create `bin` and `obj` directories with following commands:
 
 <pre>
 cd usim
